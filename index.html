@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tugas Web</title>
+</head>
+<body>
+
+    <!--Tabel -->
+    <h2>1. Membuat Tabel</h2>
+    
+    <table border="1" cellpadding="8" cellspacing="0" width="500">
+        <tr bgcolor="#0066cc">
+            <th rowspan="2" color="white">Nama</th>
+            <th colspan="3" color="white">Nilai</th>
+        </tr>
+        <tr bgcolor="#0066cc">
+            <th color="white">Kimia</th>
+            <th color="white">Fisika</th>
+            <th color="white">Biologi</th>
+        </tr>
+        <tr>
+            <td>Robby</td>
+            <td>76</td>
+            <td>80</td>
+            <td>81</td>
+        </tr>
+        <tr>
+            <td>Rendi</td>
+            <td>84</td>
+            <td>70</td>
+            <td>75</td>
+        </tr>
+        <tr>
+            <td>Alfian</td>
+            <td>96</td>
+            <td>70</td>
+            <td>71</td>
+        </tr>
+    </table>
+
+    <br><br><br>
+
+    <!--  Login -->
+    <h2>2. Membuat Login</h2>
+    
+    <fieldset style="width: 400px; padding: 20px;">
+        <legend>Login</legend>
+        
+        <form id="loginForm" onsubmit="return validateForm()">
+            <label>Username:</label>
+            <input type="text" id="username" name="username">
+            <br><br>
+            
+            <label>Password:</label>
+            <input type="password" id="password" name="password">
+            <br><br>
+            
+            <input type="checkbox" name="remember" id="remember">
+            <label for="remember">Remember me</label>
+            <br><br>
+            
+            <button type="submit">Login</button>
+        </form>
+    </fieldset>
+
+   
+
+</body>
+</html>
